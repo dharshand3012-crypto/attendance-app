@@ -1,0 +1,90 @@
+export const Colors = {
+  primary: '#1A3A6E',
+  primaryLight: '#2A5298',
+  primaryDark: '#0F2347',
+  accent: '#F5A623',
+  accentLight: '#FFD15E',
+  accentDark: '#D4880A',
+  surface: '#FFFFFF',
+  surfaceAlt: '#F0F4FF',
+  background: '#EEF2FF',
+  text: '#1A1A2E',
+  textSecondary: '#5A6A8A',
+  textLight: '#8A9BBF',
+  border: '#D0D8F0',
+  borderDark: '#B0BCE0',
+  success: '#22C55E',
+  successLight: '#DCFCE7',
+  error: '#EF4444',
+  errorLight: '#FEE2E2',
+  warning: '#F59E0B',
+  warningLight: '#FEF3C7',
+  info: '#3B82F6',
+  infoLight: '#DBEAFE',
+  present: '#22C55E',
+  presentLight: '#DCFCE7',
+  absent: '#EF4444',
+  absentLight: '#FEE2E2',
+  od: '#F59E0B',
+  odLight: '#FEF3C7',
+  white: '#FFFFFF',
+  black: '#000000',
+  overlay: 'rgba(26, 58, 110, 0.6)',
+};
+
+export const Spacing = {
+  xs: 4,
+  sm: 8,
+  md: 16,
+  lg: 24,
+  xl: 32,
+  xxl: 48,
+};
+
+export const Typography = {
+  heading1: { fontSize: 28, fontWeight: '700' as const, letterSpacing: -0.5 },
+  heading2: { fontSize: 22, fontWeight: '700' as const, letterSpacing: -0.3 },
+  heading3: { fontSize: 18, fontWeight: '600' as const },
+  heading4: { fontSize: 16, fontWeight: '600' as const },
+  body: { fontSize: 16, fontWeight: '400' as const, lineHeight: 24 },
+  bodyMedium: { fontSize: 16, fontWeight: '500' as const },
+  caption: { fontSize: 14, fontWeight: '400' as const, lineHeight: 20 },
+  captionMedium: { fontSize: 14, fontWeight: '500' as const },
+  small: { fontSize: 12, fontWeight: '400' as const },
+  smallMedium: { fontSize: 12, fontWeight: '600' as const },
+  button: { fontSize: 16, fontWeight: '600' as const },
+  buttonSm: { fontSize: 14, fontWeight: '600' as const },
+};
+
+export const Radius = {
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  xxl: 28,
+  full: 999,
+};
+
+export const Shadow = {
+  small: {
+    shadowColor: '#1A3A6E',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  medium: {
+    shadowColor: '#1A3A6E',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.12,
+    shadowRadius: 8,
+    elevation: 4,
+  },
+  large: {
+    shadowColor: '#1A3A6E',
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.16,
+    shadowRadius: 16,
+    elevation: 8,
+  },
+};

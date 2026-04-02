@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "axios": "^1.13.6",
+    "expo": "^55.0.10-canary-20260328-2049187",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "dev": "cd SSSCDigiAttendance-main && npm start",
+    "web": "cd SSSCDigiAttendance-main && npm run web",
+    "android": "cd SSSCDigiAttendance-main && npm run android",
+    "w": "npm run web",
+    "a": "npm run android"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "typescript": "^5.9.3"
+  }
+}

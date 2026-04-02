@@ -1,0 +1,28 @@
+[
+  {
+    "id": "36d5fde5-b240-480e-b933-8ec091a2b7ef",
+    "reg_number": "2024001",
+    "name": "John Doe",
+    "dob": "01012000",
+    "password": null,
+    "department": "CSE",
+    "year": "First Year",
+    "section": "A",
+    "mobile": null,
+    "gmail": "john@example.com",
+    "hostel_status": "day_scholar"
+  },
+  {
+    "id": "511ef391-b53d-45cc-af07-296ff5a71362",
+    "reg_number": "2024002",
+    "name": "Alice Smith",
+    "dob": "01012000",
+    "password": null,
+    "department": "ECE",
+    "year": "First Year",
+    "section": "A",
+    "mobile": null,
+    "gmail": "alice@example.com",
+    "hostel_status": "day_scholar"
+  }
+]

@@ -1,0 +1,14 @@
+﻿Γ£à Teacher Found: 0wt7nEbBhFaYuoyc4ldG
+Data: {
+  "section": "A",
+  "name": "Trial Teacher",
+  "assigned_periods": [],
+  "created_at": {
+    "type": "firestore/timestamp/1.0",
+    "seconds": 1774328305,
+    "nanoseconds": 425000000
+  },
+  "dob_password": "1990-01-01",
+  "mobile": "9111111111",
+  "assigned_day": "Tuesday"
+}
